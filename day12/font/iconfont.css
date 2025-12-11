@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont.ttf?t=1765442047709') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 60px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-jiantou_shang:before {
+  content: "\e634";
+}
+
+.icon-jiantou_you:before {
+  content: "\e635";
+}
+
+.icon-jiantou_xia:before {
+  content: "\e636";
+}
+
+.icon-jiantou_zuo:before {
+  content: "\e637";
+}
+

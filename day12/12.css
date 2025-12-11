@@ -1,0 +1,25 @@
+/* 初始化 */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.gamewindow {
+    width: 150vh;
+    height: 90vh;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: #000000 20px solid;
+    overflow: hidden;
+}
+.gamewindow img {
+    display: block;
+    flex: 1;
+    height: 100%;
+}
+.youxi{
+    flex:1;
+}
